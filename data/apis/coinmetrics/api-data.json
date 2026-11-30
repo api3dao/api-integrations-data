@@ -2,14 +2,18 @@
   "alias": "coinmetrics",
   "name": "Coin Metrics",
   "providerType": "rest",
-  "airnode": "0x2D652E95524c4b6D09FA149F66e2168222cd27a5",
+  "airnode": "0x6a22687281C95aa9A28Cb07446ce53B47c49DC8e",
   "previousAirnodes": [
+    {
+      "expiryTimestamp": 1796024689,
+      "airnodeAddress": "0x2D652E95524c4b6D09FA149F66e2168222cd27a5"
+    },
     {
       "expiryTimestamp": 1783320907,
       "airnodeAddress": "0xF871fb16191352E5Ad43183a996a9AA9Fd0d933b"
     }
   ],
-  "xpub": "xpub6C4fQfF3umtP4g2K3ULD9HiSAn1QygY4CNiyb72R8UZeaeyXFc7B1LHCYhLXT2ksMV8XrrEDs5Ts2VLxLMBGWhJveTVa2S9RVgNeU1ze1wA",
+  "xpub": "xpub6DRWENScKNCrttAEska1on9dYMuWzU9va6krbvZHHCMjY5syXzXcNPsPmFZtzSZNUxNGcgURDTshMgqimc74DHWKApG9GXVRxJ5njoMCYhM",
   "supportedFeedsInBatches": {
     "CoinMetrics": [
       [
