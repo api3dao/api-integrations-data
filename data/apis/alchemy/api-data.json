@@ -2,8 +2,12 @@
   "alias": "alchemy",
   "name": "Alchemy",
   "providerType": "rpc",
-  "airnode": "0x7fE93423D08b5e55000d7762F47f80e07A8F389c",
+  "airnode": "0x656aEc32F777F016fb4c0f07ff805F92B52Ca8Ba",
   "previousAirnodes": [
+    {
+      "expiryTimestamp": 1796079679,
+      "airnodeAddress": "0x7fE93423D08b5e55000d7762F47f80e07A8F389c"
+    },
     {
       "expiryTimestamp": 1780387900,
       "airnodeAddress": "0x4DC137F7A90EB83774D644fdb756ea0Ddbbaf368"
@@ -13,7 +17,7 @@
       "airnodeAddress": "0x886AD79b463B1BCa97C0fbF4D5e9782542e5EE40"
     }
   ],
-  "xpub": "xpub6CpYtYajNM2egwf1FapA77nbLLysBaJKj3F1xmN5HjVprAAjVEvaZCRmzKJ4N29Wvo4iDcpx9dejnMj3nhY7mdYS1WHdWhchwLWtKNp36Pg",
+  "xpub": "xpub6D954stiswM7Ba8XSR1ENeTynaqCanv6pRhAPoAz7KaSTRiF1Fnpqwbheyb2taQmJXhgv5Chk2gvdrYLmsVoxMUsZva6FxxdXZeJxCczcvC",
   "supportedFeedsInBatches": {
     "Alchemy": [
       [
